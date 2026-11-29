@@ -53,29 +53,29 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 ### 🔧 Accepted Kernel Patches
 
 **FireWire Subsystem**
-- [firewire: core: validate overall descriptor length in fw_core_add_descriptor()](https://github.com/torvalds/linux/commit/e8e659f79178c3c30bbfbfac7a310a2a27c9694b)
-- [firewire: core: validate sub-block lengths in fw_core_add_descriptor()](https://github.com/torvalds/linux/commit/a5367912ba81dfb3180fce89b545b009e57f17a5)
+- [firewire: core: validate overall descriptor length in fw_core_add_descriptor()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e8e659f79178c3c30bbfbfac7a310a2a27c9694b)
+- [firewire: core: validate sub-block lengths in fw_core_add_descriptor()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a5367912ba81dfb3180fce89b545b009e57f17a5)
 - [firewire: cdev: Check return value in ioctl_get_cycle_timer()](https://git.kernel.org/pub/scm/linux/kernel/git/ieee1394/linux1394.git/commit/?h=for-next&id=3110316fb834e17670ba2690ee75fb05d92b3ef1)
 
 **PCI Subsystem**
-- [PCI: mediatek-gen3: Fix 64-bit type truncation in mtk_pcie_set_trans_table()](https://github.com/torvalds/linux/commit/13335fca4c23b1a6736ec9c7efc3750154a2ca24)
+- [PCI: mediatek-gen3: Fix 64-bit type truncation in mtk_pcie_set_trans_table()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=13335fca4c23b1a6736ec9c7efc3750154a2ca24)
 - [PCI: mediatek: Fix integer truncation and handle oversized resources](https://git.kernel.org/pub/scm/linux/kernel/git/pci/pci.git/commit/?h=next&id=0abd664998828adc30df21c1ca052d3a5de910d9)
 - [PCI: mt7621: Fix reset control leak on PHY initialization failure](https://git.kernel.org/pub/scm/linux/kernel/git/pci/pci.git/commit/?h=next&id=db7c929526a3cb4b41d2371a23703380b309339e)
 
 **Sound Subsystem (ALSA – Advanced Linux Sound Architecture)**
-- [ALSA: control: Clear user-provided numid before adding a control](https://github.com/torvalds/linux/commit/1b5e85fd6cd25825c39e4385df7fb55f64b4520f)
+- [ALSA: control: Clear user-provided numid before adding a control](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=1b5e85fd6cd25825c39e4385df7fb55f64b4520f)
 - [ALSA: pcm: Fix source frame count calculation](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=553e8de72bf9f4c9da15d8f17db8044807fb0409)
 - [ALSA: core: Validate device type for dynamic minors](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=3461b38f7c4c0cbed4d797756d5dd7068e622507)
 - [ALSA: control: Trim whitespace from sysfs input](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=9626eb83c6f0f6813a5a56944a9eccd800041cc1)
 - [ALSA: control: Synchronize LED mode accesses](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=988eb45d29808f9d9c1b3ea41019d15e75203840)
 - [ALSA: control: Fix parsing of numeric fields](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ad40aa59a6ca9bf343346191f069f1153bb06aa3)
 - [ALSA: control: Validate element info in compat ioctl](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=291d8707fa439ed4ec72552e7770177f6b6514e4)
-- [ALSA: compress: Set metadata_set only after successful callback](https://github.com/torvalds/linux/commit/8794e2454799701bfe658de5bf16936275d68468)
+- [ALSA: compress: Set metadata_set only after successful callback](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=8794e2454799701bfe658de5bf16936275d68468)
 - [ALSA: jack: Fix jack control cleanup on error paths](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ebce20196346906cfa33a84a021ce8f9bd91880c)
 - [ALSA: core: Validate card indices in lookup helpers](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?h=for-next&id=aca97aad5379bc96d0493eec8ad88c79b12a113f)
 - [ALSA: compress: Fix task resource leak on copy_to_user() failure](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=1afd6b7547b2ff0824e91fdf269bbd089f767a5d)
 - [ALSA: dmaengine: Check DMA submission errors](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=1fc16c287296c81340a0060ab1ab5814fc61195a)
-- [ALSA: memalloc: Fix DMA allocation retry cleanup](https://github.com/torvalds/linux/commit/9a4a81718b057eb8768ea87aceacafdfaf3a8b38)
+- [ALSA: memalloc: Fix DMA allocation retry cleanup](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=9a4a81718b057eb8768ea87aceacafdfaf3a8b38)
 - [ALSA: pcm: Fix incorrect numerator selection in snd_interval_ratden()](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ba3540a88e5a76065aa428b74ea0fd5364558440)
 - [ALSA: pcm: Avoid reading beyond ELD monitor name](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=0dfd513a15573ffa21710f77c2926c3cbb81a7ed)
 - [sound: core: Check return value of device_create()](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=fa1658c34d1b874930d548510469f57419ceb631)
@@ -85,10 +85,10 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: atmel: ac97c: fix reset GPIO error handling](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=e1aff4d4241057636394751508e633a92f1cbbab)
 
 **NVMe Subsystem**
-- [nvmet: use appropriate types for authentication payload lengths](https://github.com/torvalds/linux/commit/5641f1304930c3101a2fb47568d539ec4b1b4462)
-- [nvmet: reject invalid write-protect feature values](https://github.com/torvalds/linux/commit/21f0f264962358f3af6e08805b21d32abdd0e35f)
-- [nvmet: synchronize DH-CHAP secret removal](https://github.com/torvalds/linux/commit/706076f51eb78ebb4cc7fb06751bf09042fb515c)
-- [nvmet: clean up DH group state on initialization failure](https://github.com/torvalds/linux/commit/920cd269c9228c5f51a8bbd65575010890797afa)
+- [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
+- [nvmet: reject invalid write-protect feature values](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=21f0f264962358f3af6e08805b21d32abdd0e35f)
+- [nvmet: synchronize DH-CHAP secret removal](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=706076f51eb78ebb4cc7fb06751bf09042fb515c)
+- [nvmet: clean up DH group state on initialization failure](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=920cd269c9228c5f51a8bbd65575010890797afa)
 
 **PHY Subsystem**
 - [phy: mediatek: mt8195: Check PLL driver setting return value](https://git.kernel.org/pub/scm/linux/kernel/git/phy/linux-phy.git/commit/?h=next&id=5597a97e4842f3c67689093e9bf1215902babf08)
