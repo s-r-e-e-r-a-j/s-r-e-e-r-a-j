@@ -83,6 +83,9 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: vmaster: Restore follower values on put failure](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=016f2e469760a9a7bb44d70c7a0c0bb732efb1fb)
 - [ALSA: vmaster: Check follower callback errors](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=97f08ceaf5bf34653a30e2270b2a9265e4e5257c)
 - [ALSA: atmel: ac97c: fix reset GPIO error handling](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=e1aff4d4241057636394751508e633a92f1cbbab)
+- [ALSA: aoa: Fix codec unregister handling](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=190551e5be955d336466e840d3d8c5b6e49e475c)
+- [ALSA: aoa: Return ENODEV when no sound card is available](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=dda6e32e2d13751fc482b23be233386ff71c154b)
+- [ALSA: aoa: Fix GPIO notification IRQ cleanup](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=845129518de69bddff23a01d83ff3a9fcb8a25d2)
 
 **NVMe Subsystem**
 - [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
