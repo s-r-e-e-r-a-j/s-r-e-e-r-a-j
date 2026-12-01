@@ -86,6 +86,7 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: aoa: Fix codec unregister handling](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=190551e5be955d336466e840d3d8c5b6e49e475c)
 - [ALSA: aoa: Return ENODEV when no sound card is available](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=dda6e32e2d13751fc482b23be233386ff71c154b)
 - [ALSA: aoa: Fix GPIO notification IRQ cleanup](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=845129518de69bddff23a01d83ff3a9fcb8a25d2)
+- [ALSA: vmaster: Retry follower initialization on failure](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=0dadd356778dc05c46d20cc92723330fe6f5eeda)
 
 **NVMe Subsystem**
 - [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
