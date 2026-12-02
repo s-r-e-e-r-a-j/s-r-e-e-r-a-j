@@ -87,6 +87,9 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: aoa: Return ENODEV when no sound card is available](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=dda6e32e2d13751fc482b23be233386ff71c154b)
 - [ALSA: aoa: Fix GPIO notification IRQ cleanup](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=845129518de69bddff23a01d83ff3a9fcb8a25d2)
 - [ALSA: vmaster: Retry follower initialization on failure](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=0dadd356778dc05c46d20cc92723330fe6f5eeda)
+- [ALSA: hda: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=e9be4c8cd79850b70a8fc35c0cb52c837fb4ddfd)
+- [ALSA: hda: cix-ipbloq: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ba80fcd7bf489ef6b854c0f3623fb4df4986e72f)
+- [ALSA: hda: tegra: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=a7d48fc278c3b77264b1e4acebac93dbd34b0ecf)
 
 **NVMe Subsystem**
 - [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
