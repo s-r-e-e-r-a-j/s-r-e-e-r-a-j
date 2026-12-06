@@ -90,6 +90,9 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: hda: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=e9be4c8cd79850b70a8fc35c0cb52c837fb4ddfd)
 - [ALSA: hda: cix-ipbloq: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ba80fcd7bf489ef6b854c0f3623fb4df4986e72f)
 - [ALSA: hda: tegra: Fix shortname truncation warning](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=a7d48fc278c3b77264b1e4acebac93dbd34b0ecf)
+- [ALSA: hda: Validate codec address before executing verb](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=121cdefb4e3f4b4d47467941117ccd4d5a18cc14)
+- [ALSA: hda: intel: Validate master count before creating link mask](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=0ac8008b06e3c70739ac7a3390d2f1590d8d0d33)
+- [ALSA: hda: Use readl() to read PPCTL register](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=d4243cdbd29f4721b7f0407bc1482540eb47ba2d)
 
 **NVMe Subsystem**
 - [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
