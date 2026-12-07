@@ -335,9 +335,7 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 ## 📫 How to Reach Me
 
 <p align="center">
-  <a href="mailto:sreeraj.s.kurup@proton.me">
-  <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email">
-  </a>
+  <a href="mailto:sreeraj.s.kurup@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email"></a>
   <a href="mailto: sreekuttan2156239@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">  </a> 
   <a href="https://instagram.com/s_r_e_e_r_a__j"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a> 
   <a href="https://www.linkedin.com/in/sreeraj-s-kurup"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
