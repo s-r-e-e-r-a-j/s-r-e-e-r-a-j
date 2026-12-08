@@ -94,6 +94,7 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [ALSA: hda: intel: Validate master count before creating link mask](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=0ac8008b06e3c70739ac7a3390d2f1590d8d0d33)
 - [ALSA: hda: Use readl() to read PPCTL register](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=d4243cdbd29f4721b7f0407bc1482540eb47ba2d)
 - [ALSA: hda: Reset jack_detect on failure](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=ad91e20f4e13235a82f788b80ee367bd87a25cf0)
+- [ALSA: hda: Validate codec address in get_response](https://git.kernel.org/pub/scm/linux/kernel/git/tiwai/sound.git/commit/?id=e5f6eae012fbc6139c1919eaa0451c12347597ee)
 
 **NVMe Subsystem**
 - [nvmet: use appropriate types for authentication payload lengths](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5641f1304930c3101a2fb47568d539ec4b1b4462)
