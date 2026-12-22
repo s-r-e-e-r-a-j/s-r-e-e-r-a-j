@@ -55,7 +55,7 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 **FireWire Subsystem**
 - [firewire: core: validate overall descriptor length in fw_core_add_descriptor()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=e8e659f79178c3c30bbfbfac7a310a2a27c9694b)
 - [firewire: core: validate sub-block lengths in fw_core_add_descriptor()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=a5367912ba81dfb3180fce89b545b009e57f17a5)
-- [firewire: cdev: Check return value in ioctl_get_cycle_timer()](https://git.kernel.org/pub/scm/linux/kernel/git/ieee1394/linux1394.git/commit/?h=for-next&id=3110316fb834e17670ba2690ee75fb05d92b3ef1)
+- [firewire: cdev: Check return value in ioctl_get_cycle_timer()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=3110316fb834e17670ba2690ee75fb05d92b3ef1)
 
 **PCI Subsystem**
 - [PCI: mediatek-gen3: Fix 64-bit type truncation in mtk_pcie_set_trans_table()](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=13335fca4c23b1a6736ec9c7efc3750154a2ca24)
