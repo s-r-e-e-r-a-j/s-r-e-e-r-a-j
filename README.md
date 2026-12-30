@@ -48,7 +48,7 @@ With experience in **JavaScript**, **Python**, **C**, and several other language
 
 ## 🐧 Linux Kernel Development & Upstream Contributions
 
-Active Linux Kernel Developer and Contributor, with patches accepted into mainline and subsystem maintainer trees across multiple kernel subsystems.
+Active Linux Kernel Developer and Contributor, with patches accepted into the mainline kernel across multiple subsystems.
 
 ### 🔧 Accepted Kernel Patches
 
@@ -103,7 +103,7 @@ Active Linux Kernel Developer and Contributor, with patches accepted into mainli
 - [nvmet: clean up DH group state on initialization failure](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=920cd269c9228c5f51a8bbd65575010890797afa)
 
 **PHY Subsystem**
-- [phy: mediatek: mt8195: Check PLL driver setting return value](https://git.kernel.org/pub/scm/linux/kernel/git/phy/linux-phy.git/commit/?h=next&id=5597a97e4842f3c67689093e9bf1215902babf08)
+- [phy: mediatek: mt8195: Check PLL driver setting return value](https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=5597a97e4842f3c67689093e9bf1215902babf08)
 
 ---
 
